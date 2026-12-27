@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">FedHAR: learn separately, improve together</title>
+<desc id="desc">Three participants train on separate data partitions. Model updates move to a coordinator and an averaged model returns. This project simulates the process locally.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#153e42}.node{fill:#fff;stroke:#a8cbc7;stroke-width:2}.flow{stroke:#168577;stroke-width:3;fill:none;stroke-dasharray:8 8;animation:move 4s linear 1}@keyframes move{to{stroke-dashoffset:-160}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style>
+<rect width="960" height="300" rx="22" fill="#edf6f3"/>
+<text x="35" y="42" font-size="22" font-weight="700">Learn separately. Improve together.</text>
+<text x="35" y="69" font-size="14">FedHAR · reproducible federated learning on your laptop</text>
+<path class="flow" d="M245 125 L650 180 M245 190 L650 190 M245 255 L650 200"/>
+<rect class="node" x="35" y="98" width="210" height="48" rx="12"/><text x="53" y="128" font-size="16">Participant A · local model</text>
+<rect class="node" x="35" y="164" width="210" height="48" rx="12"/><text x="53" y="194" font-size="16">Participant B · local model</text>
+<rect class="node" x="35" y="230" width="210" height="48" rx="12"/><text x="53" y="260" font-size="16">Participant C · local model</text>
+<rect x="338" y="167" width="200" height="42" rx="12" fill="#edf6f3"/><text x="355" y="193" font-size="15">Send model updates →</text>
+<rect class="node" x="650" y="133" width="275" height="105" rx="15"/>
+<text x="676" y="168" font-size="19" font-weight="700">Weighted aggregation</text><text x="676" y="197" font-size="15">Combine learning, repeat rounds</text><text x="676" y="220" font-size="13">← Return the shared model</text>
+</svg>

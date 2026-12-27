@@ -1,0 +1,9 @@
+{
+  "algorithm": "fedprox",
+  "rounds": 30,
+  "local_epochs": 2,
+  "fraction": 0.6,
+  "dropout": 0.2,
+  "mu": 0.01,
+  "seed": 42
+}

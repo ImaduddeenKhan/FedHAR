@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible software problem
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Describe expected and actual behavior without personal data.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Minimal reproduction
+      description: Include commands and a small synthetic example, not private participant data.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Environment
+      description: Paste the output of fedhar doctor and relevant dependency versions.
+    validations:
+      required: true

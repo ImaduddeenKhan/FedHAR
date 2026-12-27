@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the software version and separately cite the dataset used in your experiments."
+title: "FedHAR: Reproducible Federated Activity Recognition"
+type: software
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - name: "FedHAR contributors"
+abstract: "A lightweight local simulator and CLI for comparing federated, centralized and local-only activity classification."
