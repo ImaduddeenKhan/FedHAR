@@ -11,3 +11,5 @@ Publish the contents of **this `fedhar` directory** as the repository root. Do n
 7. Tag the reviewed commit `v0.1.0`, attach wheel/source archives and their checksums to a GitHub release, and link the validation record. The build itself does not publish anything.
 
 Use `.gitignore` to exclude local artifacts, then inspect `git status` and the proposed diff before pushing. Reports for publication should contain public or synthetic data only. The animation and walkthrough are bundled locally and need no third-party service.
+
+8. After verifying the public release and its install instructions, record the full-screen walkthrough or capture screenshots. Show the install, offline demo, comparison report, and a prediction. Use synthetic inputs, check that the recording contains no private windows or paths, and link the finished media from the README.

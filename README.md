@@ -1,5 +1,18 @@
 # FedHAR
 
+[Download v0.1.0](https://github.com/ImaduddeenKhan/FedHAR/releases/tag/v0.1.0) · [First experiment](docs/FIRST_EXPERIMENT.md) · [Agent setup](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+<details>
+<summary>Set up FedHAR with your coding agent</summary>
+
+Open this repository in Codex, Cursor, Claude Code, or Copilot and paste:
+
+> Read AGENTS.md, install FedHAR in a local virtual environment, and run the offline demo. Show me where to open the report and explain the difference between the centralized and federated results.
+
+</details>
+
+Star the repository on GitHub if you want to bookmark it and show support.
+
 [![Tests and package](https://github.com/ImaduddeenKhan/FedHAR/actions/workflows/ci.yml/badge.svg)](https://github.com/ImaduddeenKhan/FedHAR/actions/workflows/ci.yml)
 
 ```bash
