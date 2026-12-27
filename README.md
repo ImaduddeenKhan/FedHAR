@@ -64,6 +64,28 @@ fedhar predict runs/demo/fedavg/model.npz runs/demo/sample.csv --output predicti
 
 Already used `runs/demo`? Choose another output directory. FedHAR deliberately refuses to overwrite an experiment.
 
+## Walk through your first experiment
+
+The screenshots use the v0.1.0 release wheel and output from an actual run of the synthetic demo. Use the copyable commands above to follow along.
+
+<details open>
+<summary>1. Install and run the demo</summary>
+
+![Windows commands for installing FedHAR and the demo output comparing five methods](docs/assets/walkthrough-quickstart.png)
+
+</details>
+
+<details open>
+<summary>2. Read the comparison report</summary>
+
+![FedHAR report showing macro-F1, accuracy, examples processed, and modeled update traffic for each method](docs/assets/walkthrough-report.png)
+
+Start with **Macro-F1**, which gives each activity equal weight. Check **Accuracy** for the fraction of correct predictions and **Examples processed** for the amount of training work. **Modeled MiB** estimates model traffic for successful federated clients. The report leaves centralized data transfer outside that estimate.
+
+Open the **FedAvg detailed report** from the comparison page to see which activities the model confuses and how it performs on each held-out participant. The synthetic scores illustrate the workflow. Run the UCI benchmark below to see results from recorded activity data.
+
+</details>
+
 ## Run the real activity benchmark
 
 ```bash
